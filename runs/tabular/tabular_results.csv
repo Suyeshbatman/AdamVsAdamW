@@ -1,0 +1,5 @@
+task,optimizer,lr,weight_decay,epochs,best_test_loss
+linear,adam,0.001,0.001,20,0.08400113582611084
+linear,adamw,0.001,0.001,20,0.08397582125663758
+logistic,adam,0.001,0.001,20,0.3783475258350372
+logistic,adamw,0.001,0.001,20,0.37833295702934266
